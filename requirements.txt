@@ -1,0 +1,12 @@
+# OCR offline de Windows (Windows.Media.Ocr) y proyeccion WinRT
+winsdk>=1.0.0b10
+# Cliente de UI Automation
+uiautomation>=2.0.18
+comtypes>=1.2.0
+# Captura de ventana con PrintWindow y consultas Win32
+pywin32>=306
+# Tratamiento de imagen previo al OCR
+pillow>=10.0.0
+numpy>=1.24.0
+# Enganche global de teclado
+keyboard>=0.13.5
